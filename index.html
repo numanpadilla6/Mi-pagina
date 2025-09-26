@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo de la Fotografía</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Mundo de la Fotografía</h1>
+        <p>Capturando momentos únicos</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#tecnicas">Técnicas</a></li>
+            <li><a href="#equipos">Equipos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <article>
+                <h2>Bienvenido al Arte de la Fotografía</h2>
+                <p>La fotografía es mucho más que capturar imágenes; es el arte de congelar momentos en el tiempo, de contar historias sin palabras y de mostrar la belleza que nos rodea desde perspectivas únicas.</p>
+                <img src="images.jpeg" alt="Persona tomando foto a un paisaje" class="hero-image">
+                <p>En este espacio exploraremos diferentes aspectos de la fotografía, desde técnicas básicas hasta equipos profesionales, pasando por inspiración y consejos prácticos para mejorar tus habilidades.</p>
+                <button class="cta-button" onclick="scrollToSection('galeria')">Ver Galería</button>
+            </article>
+        </section>
+        <section id="galeria">
+            <h2>Galería de Fotografías</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=300&h=300&fit=crop" alt="Paisaje montañoso">
+                    <h3>Paisajes</h3>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554080353-a576cf803bda?w=300&h=300&fit=crop" alt="Retrato artístico">
+                    <h3>Retratos</h3>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1495954484750-af469f2f9be5?w=300&h=300&fit=crop" alt="Fotografía urbana">
+                    <h3>Urbana</h3>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=300&h=300&fit=crop" alt="Naturaleza">
+                    <h3>Naturaleza</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnicas">
+            <article>
+                <h2>Técnicas Fotográficas</h2>
+                <p>Dominar las técnicas básicas es fundamental para crear fotografías impactantes:</p>
+                <ul>
+                    <li><strong>Regla de los tercios:</strong> Divide la imagen en nueve partes iguales</li>
+                    <li><strong>Composición:</strong> Organiza los elementos de manera armoniosa</li>
+                    <li><strong>Iluminación:</strong> Aprovecha la luz natural y artificial</li>
+                    <li><strong>Profundidad de campo:</strong> Controla qué partes están enfocadas</li>
+                </ul>
+
+                <h3>Configuraciones Básicas</h3>
+                <ol>
+                    <li>Ajusta la apertura del diafragma (f/)</li>
+                    <li>Configura la velocidad de obturación</li>
+                    <li>Establece la sensibilidad ISO</li>
+                    <li>Enfoca correctamente el sujeto</li>
+                    <li>Compone la imagen siguiendo las reglas básicas</li>
+                </ol>
+
+                <div class="video-container">
+                    <div class="iframe-container">
+                        <iframe src="https://www.youtube.com/embed/qdYeNkYUuQ8" title="Introducción a la Fotografía - YouTube" allowfullscreen></iframe>
+                    </div>
+                    <p>Video tutorial en español: Introducción a la fotografía</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="equipos">
+            <h2>Equipos y Accesorios</h2>
+            
+            <table class="equipment-table">
+                <thead>
+                    <tr>
+                        <th>Tipo de Equipo</th>
+                        <th>Modelo Recomendado</th>
+                        <th>Precio Aproximado</th>
+                        <th>Nivel</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cámara DSLR</td>
+                        <td>Canon EOS 2000D</td>
+                        <td>$1.600.000 - $2.000.000 COP</td>
+                        <td>Principiante</td>
+                    </tr>
+                    <tr>
+                        <td>Cámara Mirrorless</td>
+                        <td>Sony Alpha a6000</td>
+                        <td>$2.400.000 - $3.200.000 COP</td>
+                        <td>Intermedio</td>
+                    </tr>
+                    <tr>
+                        <td>Objetivo 50mm</td>
+                        <td>Canon EF 50mm f/1.8</td>
+                        <td>$480.000 - $600.000 COP</td>
+                        <td>Todos los niveles</td>
+                    </tr>
+                    <tr>
+                        <td>Trípode</td>
+                        <td>Manfrotto Element</td>
+                        <td>$320.000 - $480.000 COP</td>
+                        <td>Todos los niveles</td>
+                    </tr>
+                    <tr>
+                        <td>Flash Externo</td>
+                        <td>Godox TT685</td>
+                        <td>$400.000 - $560.000 COP</td>
+                        <td>Avanzado</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="buttons-container">
+                <button class="equipment-btn" onclick="showEquipmentInfo('cameras')">Ver Cámaras</button>
+                <button class="equipment-btn" onclick="showEquipmentInfo('lenses')">Ver Objetivos</button>
+                <button class="equipment-btn" onclick="showEquipmentInfo('accessories')">Ver Accesorios</button>
+            </div>
+
+            <div id="equipment-info" class="equipment-info">
+                <p>Selecciona una categoría para ver más información sobre equipos fotográficos.</p>
+            </div>
+        </section>
+
+        <section id="recursos">
+            <h2>Recursos Adicionales</h2>
+            <p>Explora estos recursos externos para ampliar tus conocimientos:</p>
+            
+            <div class="iframe-container">
+            <iframe src="https://www.youtube.com/embed/qQMridBZFpA" 
+                title="Video de fotografía recomendado" 
+                allowfullscreen>
+            </iframe>
+            </div>
+
+            <div class="external-links">
+                <h3>Enlaces Útiles</h3>
+                <ul>
+                    <li><a href="https://www.adobe.com/products/photoshop-lightroom.html" target="_blank">Adobe Lightroom</a> - Software de edición</li>
+                    <li><a href="https://unsplash.com/" target="_blank">Unsplash</a> - Fotografías gratuitas de alta calidad</li>
+                    <li><a href="https://www.flickr.com/" target="_blank">Flickr</a> - Comunidad de fotógrafos</li>
+                    <li><a href="https://petapixel.com/" target="_blank">PetaPixel</a> - Noticias y tutoriales</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <article>
+                <h2>Contacto</h2>
+                <p>¿Tienes preguntas sobre fotografía o quieres compartir tus trabajos?</p>
+                <div class="contact-form">
+                    <form onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Nombre:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje:</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mundo de la Fotografía. Todos los derechos reservados.</p>
+        <p>Creado con HTML5 y CSS3 | <a href="#inicio">Volver al inicio</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
